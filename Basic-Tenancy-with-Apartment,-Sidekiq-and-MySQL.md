@@ -17,8 +17,8 @@ The two gems that you need are:
 
 # Step 1: Add Apartment and Apartment-Sidekiq to Your Gemfile
 
-gem 'apartment', :git => "https://github.com/mikecmpbll/apartment.git", :branch => flexible-switching"
-gem 'apartment-sidekiq'
+    gem 'apartment', :git => "https://github.com/mikecmpbll/apartment.git", :branch => flexible-switching"
+    gem 'apartment-sidekiq'
 
 # Step 2: Generate the Initializer
 
