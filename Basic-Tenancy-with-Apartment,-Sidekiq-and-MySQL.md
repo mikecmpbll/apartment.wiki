@@ -29,3 +29,7 @@ Use the following command to generate the initializer
 # Step 3: Edit the Initializer and Turn on use_schemas like this:
 
     config.use_schemas = true
+
+# Step 4: Migrations
+
+Note: This needs to be done.
